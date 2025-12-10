@@ -1,0 +1,34 @@
+.favorites-page {
+  min-height: calc(100vh - 200px);
+}
+
+.favorites-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.no-favorites {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--text-secondary);
+}
+
+.no-favorites p {
+  font-size: 1.125rem;
+  margin: 0.5rem 0;
+}
+
+.favorites-info {
+  text-align: center;
+  margin-top: 2rem;
+  padding: 1rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .favorites-container {
+    padding: 1rem;
+  }
+}
+
