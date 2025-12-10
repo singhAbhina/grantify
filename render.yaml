@@ -1,0 +1,9 @@
+# Render Blueprint for Movie Browser
+# Note: Render static sites are typically configured via the dashboard
+# This file is for reference. For static sites, use the Render dashboard:
+# 1. New + → Static Site
+# 2. Connect GitHub repo: singhAbhina/grantify
+# 3. Build Command: npm install && npm run build
+# 4. Publish Directory: dist
+# 5. Add Environment Variable: VITE_TMDB_API_KEY
+

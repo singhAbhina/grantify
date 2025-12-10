@@ -154,6 +154,39 @@ API endpoints used:
 5. Publish directory: `dist`
 6. Add `VITE_TMDB_API_KEY` in site settings → Environment variables
 
+### Render (Recommended)
+1. **Push your code to GitHub** (already done ✅)
+   - Repository: https://github.com/singhAbhina/grantify.git
+
+2. **Create a new Static Site on Render**:
+   - Go to [Render Dashboard](https://dashboard.render.com/)
+   - Click "New +" → "Static Site"
+   - Connect your GitHub repository: `singhAbhina/grantify`
+   - Configure the following:
+     - **Name**: `movie-browser` (or any name you prefer)
+     - **Branch**: `main`
+     - **Build Command**: `npm install && npm run build`
+     - **Publish Directory**: `dist`
+   
+3. **Add Environment Variable**:
+   - In the Render dashboard, go to your static site settings
+   - Navigate to "Environment" section
+   - Add a new environment variable:
+     - **Key**: `VITE_TMDB_API_KEY`
+     - **Value**: Your TMDB API key
+   - Click "Save Changes"
+
+4. **Deploy**:
+   - Click "Create Static Site"
+   - Render will automatically build and deploy your site
+   - Your site will be available at: `https://movie-browser.onrender.com` (or your custom domain)
+
+5. **Automatic Deployments**:
+   - Render automatically deploys on every push to the `main` branch
+   - You can also manually trigger deployments from the dashboard
+
+**Note**: The `render.yaml` file is included in the repository for easy configuration, but you can also configure manually through the Render dashboard.
+
 ### GitHub Pages
 1. Install `gh-pages`: `npm install --save-dev gh-pages`
 2. Add to `package.json`:
